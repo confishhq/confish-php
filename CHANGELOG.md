@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.3.2 — 2026-12-14
+
+### Security
+
+- Raised the `guzzlehttp/guzzle` constraint to `^7.17.4 || ^8.6.4` (from
+  `^7.5 || ^8.0`), so installing the SDK can no longer resolve a Guzzle
+  release affected by the 2026 Guzzle advisories (cookie scoping, proxy
+  credential disclosure, host-validation bypasses, header parsing). Both
+  floors already require a patched `guzzlehttp/psr7`. Public API and the
+  `php: ^8.1` floor are unchanged.
+
 ## v0.3.1 — 2026-09-28
 
 ### Changed
