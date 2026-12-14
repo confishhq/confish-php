@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- **PHP 8.2 is now the minimum** (`php: ^8.2`, from `^8.1`). PHP 8.1 stopped
+  receiving security fixes at the end of 2025. Composer keeps PHP 8.1 projects
+  on v0.3.2, which remains fully functional.
+- Dev: `phpunit/phpunit` raised to `^11.5` (from `^10.5`), now that the PHP
+  floor allows it. CI matrix is PHP 8.2–8.5.
+
 ## v0.3.2 — 2026-12-14
 
 ### Security

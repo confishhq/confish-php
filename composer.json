@@ -9,14 +9,14 @@
         { "name": "confish" }
     ],
     "require": {
-        "php": "^8.1",
+        "php": "^8.2",
         "ext-json": "*",
         "guzzlehttp/guzzle": "^7.17.4 || ^8.6.4",
         "psr/log": "^2.0 || ^3.0"
     },
     "require-dev": {
         "monolog/monolog": "^3.0",
-        "phpunit/phpunit": "^10.5",
+        "phpunit/phpunit": "^11.5",
         "phpstan/phpstan": "^2.2"
     },
     "suggest": {
